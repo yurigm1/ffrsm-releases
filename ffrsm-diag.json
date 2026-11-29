@@ -1,0 +1,11 @@
+{
+    "name": "FFR Save Manager (diagnostics)",
+    "url": "https://github.com/yurigm1/ffrsm-releases",
+    "tag": "diag",
+    "assets": [
+        {
+            "name": "ffrsm-diag.zip",
+            "path": "/switch/ffrsm-diag"
+        }
+    ]
+}

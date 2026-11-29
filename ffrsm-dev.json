@@ -1,0 +1,11 @@
+{
+    "name": "FFR Save Manager (dev)",
+    "url": "https://github.com/yurigm1/ffrsm-releases",
+    "tag": "dev",
+    "assets": [
+        {
+            "name": "ffrsm-dev.nro",
+            "path": "/switch/ffrsm-dev/ffrsm-dev.nro"
+        }
+    ]
+}
