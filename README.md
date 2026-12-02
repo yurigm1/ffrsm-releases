@@ -24,7 +24,7 @@ In development. No release yet.
 ## Planned features
 
 - [ ] Pick a Switch user and open that user's saves; save info
-- [ ] **Back up all saves** to `switch/ffrsm/backups/<title id>/<user>/`
+- [ ] **Back up all saves** to `switch/ffsm/ffrsm/backups/<title id>/<user>/`
 - [ ] **Restore** a whole backup zip or a single file
 - [ ] Edit Gil, items, characters, equipment, Visions and more
 - [ ] **Save mode**: `safe` (zip for JKSV, default) or direct writes into the game, always after a backup
@@ -37,14 +37,14 @@ In development. No release yet.
 
 1. Download [`ffrsm.json`](ffrsm.json) and copy it to `sdmc:/config/sphaira/github/ffrsm.json` on your SD card.
 2. Open sphaira, go to the GitHub menu and select **FFR Save Manager**.
-3. Pick the latest release. The app installs to `/switch/ffrsm/ffrsm.nro`.
+3. Pick the latest release. The app installs to `/switch/ffsm/ffrsm.nro`.
 
-**Manually:** download `ffrsm.nro` from the latest release and copy it to `sdmc:/switch/ffrsm/`. Launch it from the
+**Manually:** download `ffrsm.nro` from the latest release and copy it to `sdmc:/switch/ffsm/`. Launch it from the
 homebrew menu.
 
 Test builds: [`ffrsm-dev.json`](ffrsm-dev.json) installs the rolling development build (tag `dev`) to
-`/switch/ffrsm-dev/`; [`ffrsm-diag.json`](ffrsm-diag.json) extracts troubleshooting binaries (tag `diag`) to
-`/switch/ffrsm-diag/`. They are not meant for normal use.
+`/switch/ffsm/`; [`ffrsm-diag.json`](ffrsm-diag.json) extracts troubleshooting binaries (tag `diag`) to
+`/switch/ffsm/`. They are not meant for normal use.
 
 ## Using it
 
