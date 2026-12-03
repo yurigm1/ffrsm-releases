@@ -3,8 +3,9 @@
 A homebrew save manager for **FINAL FANTASY RESONANCE** on a modded Nintendo Switch (custom firmware). It runs straight
 on the console, with no PC or web tool needed.
 
-This repository only hosts the downloads. Grab the latest `ffrsm.nro` from the [Releases](../../releases) page, or let
-[sphaira](https://github.com/ITotalJustice/sphaira) keep it up to date for you (see below).
+This repository only hosts the downloads. The easiest way to get and update it is **[FFSM Hub](https://github.com/yurigm1/ffsm-hub-releases)**,
+one app that installs and updates every FFSM save manager. You can also get the latest `ffrsm.nro` from the
+[Releases](../../releases) page, or let [sphaira](https://github.com/ITotalJustice/sphaira) download it (see below).
 
 > **Unofficial fan project.** Not affiliated with or endorsed by Square Enix or Nintendo.
 > Always keep your own backups. Use at your own risk.
@@ -33,7 +34,10 @@ In development. No release yet.
 
 ## Install
 
-**With sphaira (recommended)**, for automatic updates:
+**With FFSM Hub (recommended):** install [FFSM Hub](https://github.com/yurigm1/ffsm-hub-releases) once, open it and pick **FFR Save Manager**
+to install or update it (stable and test builds, with checks before anything is written).
+
+**Alternative, with sphaira's GitHub downloads:**
 
 1. Download [`ffrsm.json`](ffrsm.json) and copy it to `sdmc:/config/sphaira/github/ffrsm.json` on your SD card.
 2. Open sphaira, go to the GitHub menu and select **FFR Save Manager**.
@@ -42,7 +46,7 @@ In development. No release yet.
 **Manually:** download `ffrsm.nro` from the latest release and copy it to `sdmc:/switch/ffsm/`. Launch it from the
 homebrew menu.
 
-Test builds: [`ffrsm-dev.json`](ffrsm-dev.json) installs the rolling development build (tag `dev`) to
+Test builds (also available in FFSM Hub; these JSONs are the sphaira alternative): [`ffrsm-dev.json`](ffrsm-dev.json) installs the rolling development build (tag `dev`) to
 `/switch/ffsm/`; [`ffrsm-diag.json`](ffrsm-diag.json) extracts troubleshooting binaries (tag `diag`) to
 `/switch/ffsm/`. They are not meant for normal use.
 
